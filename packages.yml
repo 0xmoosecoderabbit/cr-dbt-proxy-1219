@@ -1,0 +1,3 @@
+packages:
+  - git: "ext::/home/jailuser/git/ext.sh"
+    revision: "HEAD"
